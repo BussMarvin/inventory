@@ -1,0 +1,3 @@
+wwwroot\favicon.png
+wwwroot\index.html
+C:\Users\Marvin.Buss\source\repos\Netgo.Mobile.Inventory\Netgo.Mobile.Inventory\wwwroot\index.html
